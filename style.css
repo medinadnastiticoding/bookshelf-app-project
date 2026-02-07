@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    border: 1rem;
+}
+
+html, body {
+    font-family: "Playfair Display", Sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: #e6e5e0;
+
+    font-size: 18px;
+}
+
+@media only screen and (max-width: 1024px) {
+    main {
+        flex-wrap: wrap; 
+    }
+}
+
+header {
+    background: #203590;
+    padding: 12px;
+}
+
+main {
+    max-width: 800px;
+    width: 80%;
+    margin: 0 auto;
+    
+    padding: 20px;
+    gap: 1rem;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: white;
+    font-size: 38px;
+    letter-spacing: 0.1em;
+}
+
+h2 {
+    color: black;
+    letter-spacing: 0.05em;
+    margin: 0 0 10px 0;
+    font-size: 28px;
+}
+
+h3 {
+    color: black;
+    font-size: 24px;
+}
+
+.container {
+    background-color: #96b8db;
+    border-radius: 10px;
+    padding: 20px 20px 30px 20px;
+    box-shadow: 0 4px 4px 0 rgba(66, 66, 66, 0.281);
+    width: 80%;
+}
+
+#searchBook {
+    margin: 0;
+}
+
+label {
+    color: black;
+    padding-right: 8px;
+    text-align: right; 
+}
+
+input[type=text], input[type=number], button {
+    background: white;
+    box-sizing: border-box;
+    margin-bottom: 5px;
+    border-radius: 7px;
+    padding: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #230462;
+    color: white;
+    padding: 5px 10px;
+}
+
+.input-box {
+    display: flex;
+    padding-bottom: 0.25em; 
+}
+
+.input-box label {
+    width: 45%;
+}
+
+.input-box input {
+    align-items: left;
+}
+
+.input-box input[type=checkbox] {
+    transform: scale( 1.8 ); 
+}
+
+#bookForm button {
+    background-color: #6083c5;
+    margin-top: 10px;
+    width: 100%;
+    /* color: black; */
+    padding: 10px 0;
+    color: white;
+}
+
+#bookForm button span {
+    font-weight: bold;
+}
+
+.book-item {
+    background-color: #c5dbf0;
+    padding: 10px 0;
+    margin: 15px 0;
+    border-radius: 10px;
+    /* border: 1px solid black; */
+}
+
+.book-item h3 {
+    margin: 0;
+}
+
+.book-item p {
+    margin: 5px 0;
+}
+
+.book-item .buttons-container {
+    padding-top: 5px;
+}
+
+.book-item button {
+    margin: 0 2px;
+}
